@@ -1,4 +1,4 @@
-### Hi there, I'm [Bram Musuko Panjaitan](https://bmusuko.ninja) 👋
+### Hi there, I'm [Bram Musuko Panjaitan](https://bram.money) 👋
 - 🔭 I’m currently working on TikTok as Software Engineer
 - 📫 You can send me an email at bram.musuko@gmail.com or hmu on twitter @bmusuko
 
